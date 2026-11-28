@@ -4,7 +4,7 @@ PRODID:-//C&M BAR//Planning editorial//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:C&M BAR | Planning éditorial
-X-WR-CALDESC:Publications C&M BAR, à partir de décembre 2026. Les vidéo
+X-WR-CALDESC:Publications C&M BAR, à partir de novembre 2026. Les vidéo
  s et photos déjà sorties ne sont pas reprogrammées.
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
@@ -38,11 +38,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20261205-storyteaser-246@cm-bar
 DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
 SUMMARY:STORY | Teaser Apple Pie Old Fashioned
 DESCRIPTION:Statut : À publier. Format : Story. Responsable : Équipe C&M
-  BAR. Teaser en vue de la vidéo duo du 6 décembre\, sans publication du
+  BAR. Teaser en vue de la vidéo duo du 29 novembre\, sans publication du
   cocktail complet. Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -50,8 +50,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20261206-V13-254@cm-bar
 DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
 SUMMARY:VIDÉO DUO | Apple Pie Old Fashioned
 DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément &
   Maxime. Revisite de l'Old Fashioned classique déjà publié. Fiche tech
@@ -66,11 +66,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20261209-V13-262@cm-bar
 DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:PHOTO DUO | Apple Pie Old Fashioned
 DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément & 
- Maxime. Photo liée à la vidéo duo du 6 décembre. Old Fashioned classi
+ Maxime. Photo liée à la vidéo duo du 29 novembre. Old Fashioned classi
  que déjà publié : ne pas le republier. Fiche technique Drive : https:/
  /docs.google.com/spreadsheets/d/195t5zPmIZP16hy39t5r39m5aiQsCZiOv/edit Pl
  anning prévisionnel\, date modifiable.
