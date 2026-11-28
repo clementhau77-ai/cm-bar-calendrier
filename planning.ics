@@ -1,173 +1,243 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//C&M BAR//Calendrier editorial//FR
+PRODID:-//C&M BAR//Planning editorial//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:C&M BAR | Planning éditorial
-X-WR-CALDESC:Publications et tournages C&M BAR - Décembre 2026 et suite
+X-WR-CALDESC:Publications C&M BAR, à partir de décembre 2026. Les vidéo
+ s et photos déjà sorties ne sont pas reprogrammées.
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-UID:20261202-V12-222@cm-bar
-DTSTAMP:20261128T170000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:PHOTO DUO | Original Piña Colada
-DESCRIPTION:Publication photo en duo. Cocktail : Original Piña Colada (C
- oco Water). Barmans : Clément et Maxime. Vidéo associée : V12. Fiche 
- technique : https://docs.google.com/spreadsheets/d/1nF1-QpmvSNINVRxXzDY_
- 4f7J72uFnpbM/edit . Musique associée : Cola (CamelPhat & Elderbrook). C
- omposition de la FT : Havana Club 3 Ans 60 ml\, eau de coco fraîche 120
-  ml\, 4 morceaux d'ananas et 2 barspoons de sucre blanc. DA à définir.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261203-V10-230@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:PHOTO SOLO | Le Girly's | Clément
-DESCRIPTION:Publication photo solo. Cocktail : Le Girly's. Barman : Clém
- ent. Vidéo associée : V10. Fiche technique : https://docs.google.com/s
- preadsheets/d/1PN_YyFtDjcKfezuuTVTvj40CsFTVq4_q/edit . Musique associée
-  : Into You (début à 00:50\, selon fichier Drive). Composition de la F
- T : tequila strawberry Kick the Rules 40 ml\, jus Paloma Caraïbos 40 ml
- \, purée de framboise Ponthier 20 ml\, citron vert 10 ml. DA à défini
- r.
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément. P
+ hoto du cocktail dont la vidéo est déjà publiée. Musique dossier Driv
+ e : Into You (00:50). Fiche technique Drive : https://docs.google.com/spr
+ eadsheets/d/1PN_YyFtDjcKfezuuTVTvj40CsFTVq4_q/edit Planning prévisionnel
+ \, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261204-V11-238@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Photo solo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nVi
- déo associée : V11\nRépartition : Solo 2\nNotes : Photo associée à 
- la vidéo
+SUMMARY:PHOTO SOLO | New York Sour | Maxime
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Maxime. Pho
+ to du New York Sour dont la vidéo est déjà publiée. Musique dossier D
+ rive : California Dreamin' (Hazel English). Fiche technique Drive : https
+ ://docs.google.com/spreadsheets/d/1_GR8Gac1eM9gd0kl7zJUmZaM9DPBz_zB/edit 
+ Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261205-storyteaser-246@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Story teaser — Marque apparente si possible
-DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\n
- Notes : Teaser dimanche
+SUMMARY:STORY | Teaser Apple Pie Old Fashioned
+DESCRIPTION:Statut : À publier. Format : Story. Responsable : Équipe C&M
+  BAR. Teaser en vue de la vidéo duo du 6 décembre\, sans publication du
+  cocktail complet. Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261206-V13-254@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:Vidéo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
-  Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Nom modifia
- ble
+SUMMARY:VIDÉO DUO | Apple Pie Old Fashioned
+DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément &
+  Maxime. Revisite de l'Old Fashioned classique déjà publié. Fiche tech
+ nique : bourbon Maker's Mark\, calvados\, sirop de pomme rôtie\, Angostu
+ ra\, soda San Pellegrino\, sucre. Musique associée : It's a Man's Man's 
+ Man's World. Fiche technique Drive : https://docs.google.com/spreadsheets
+ /d/195t5zPmIZP16hy39t5r39m5aiQsCZiOv/edit Planning prévisionnel\, date m
+ odifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209-V13-262@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Photo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
-  Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Photo assoc
- iée à la vidéo
+SUMMARY:PHOTO DUO | Apple Pie Old Fashioned
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément & 
+ Maxime. Photo liée à la vidéo duo du 6 décembre. Old Fashioned classi
+ que déjà publié : ne pas le republier. Fiche technique Drive : https:/
+ /docs.google.com/spreadsheets/d/195t5zPmIZP16hy39t5r39m5aiQsCZiOv/edit Pl
+ anning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210-V14-270@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:VIDÉO SOLO | Russian Cookies | Clément
-DESCRIPTION:Publication vidéo solo. Cocktail : Russian Cookies. Barman :
-  Clément. Vidéo associée : V14. Fiche technique : https://docs.google
- .com/spreadsheets/d/1YCRH4TdbybzHrHIi3PcAKCytGFBLEQX5/edit . Musique ass
- ociée : Танцы (extrait 00:11 à 00:35\, selon fichier Drive). Comp
- osition de la FT : vodka Absolut fat-wash cookie 40 ml\, liqueur de caf
- é Fair 20 ml\, expresso Nespresso 10 ml\, crème fraîche 30 % MG 30 ml
- . DA à définir.
+DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément. 
+ Fat-wash vodka Absolut aux cookies\, liqueur de café Fair\, espresso Nes
+ presso et crème fraîche. Musique dossier : Танцы\, extrait 00:11-0
+ 0:35. Fiche technique Drive : https://docs.google.com/spreadsheets/d/1YCR
+ H4TdbybzHrHIi3PcAKCytGFBLEQX5/edit Planning prévisionnel\, date modifiab
+ le.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-V15-278@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Vidéo solo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nVi
- déo associée : V15\nRépartition : Solo 2\nNotes : Nom modifiable
+SUMMARY:VIDÉO SOLO | Maxime Margarita | Maxime
+DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Maxime. Co
+ cktail tequila Volcan Blanco\, jus de citron vert et jaune\, Cointreau\, 
+ sirop de sucre. Musique dossier : Bad Bunny (fichier fourni). Fiche techn
+ ique Drive : https://docs.google.com/spreadsheets/d/19JsFyVt-xcoG91yXlpfe
+ EnH8d0ytGSNV/edit Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212-storyteaser-286@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Story teaser — Marque apparente si possible
-DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\n
- Notes : Teaser dimanche
+SUMMARY:STORY | Teaser Piña Colada classique
+DESCRIPTION:Statut : À publier. Format : Story. Responsable : Équipe C&M
+  BAR. Teaser en vue de la vidéo duo du 13 décembre. Planning prévision
+ nel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213-V16-294@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Vidéo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
-  Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Nom modifia
- ble
+SUMMARY:VIDÉO DUO | Piña Colada classique
+DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément &
+  Maxime. Version classique\, base Havana Club 3 ans\, crème de coco Pont
+ hier\, jus d'ananas et crème. Musique associée : Stayin' Alive (Bee Gee
+ s). Fiche technique Drive : https://docs.google.com/spreadsheets/d/1wcSzr
+ tcJUs08gS_KumrI9llrUimFaN3s/edit Planning prévisionnel\, date modifiable
+ .
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216-V16-302@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Photo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
-  Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Photo assoc
- iée à la vidéo
+SUMMARY:PHOTO DUO | Piña Colada classique
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément & 
+ Maxime. Photo liée à la vidéo duo du 13 décembre. Fiche technique Dri
+ ve : https://docs.google.com/spreadsheets/d/1wcSzrtcJUs08gS_KumrI9llrUimF
+ aN3s/edit Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217-V14-310@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:PHOTO SOLO | Russian Cookies | Clément
-DESCRIPTION:Publication photo solo associée à la vidéo V14 du 10 déce
- mbre. Barman : Clément. Fiche technique : https://docs.google.com/sprea
- dsheets/d/1YCRH4TdbybzHrHIi3PcAKCytGFBLEQX5/edit . Cocktail : Russian Co
- okies. DA à définir.
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément. P
+ hoto associée à la vidéo du 10 décembre. Fiche technique Drive : http
+ s://docs.google.com/spreadsheets/d/1YCRH4TdbybzHrHIi3PcAKCytGFBLEQX5/edit
+  Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261218-V15-318@cm-bar
-DTSTAMP:20261128T170000Z
+DTSTAMP:20261128T182000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Photo solo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nVi
- déo associée : V15\nRépartition : Solo 2\nNotes : Photo associée à 
- la vidéo
+SUMMARY:PHOTO SOLO | Maxime Margarita | Maxime
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Maxime. Pho
+ to associée à la vidéo du 11 décembre. Fiche technique Drive : https:
+ //docs.google.com/spreadsheets/d/19JsFyVt-xcoG91yXlpfeEnH8d0ytGSNV/edit P
+ lanning prévisionnel\, date modifiable.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cmbar-20261219-teaser-cocowater@cm-bar
+DTSTAMP:20261128T182000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:STORY | Teaser Piña Colada Coco Water
+DESCRIPTION:Statut : À publier. Format : Story. Responsable : Équipe C&M
+  BAR. Teaser de la revisite à l'eau de coco publiée le 20 décembre. Pl
+ anning prévisionnel\, date modifiable.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cmbar-20261220-video-cocowater@cm-bar
+DTSTAMP:20261128T182000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:VIDÉO DUO | Piña Colada Coco Water
+DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément &
+  Maxime. Revisite Original Piña Colada : rhum Havana Club 3 ans\, eau de
+  coco fraîche\, morceaux d'ananas et sucre blanc. Musique associée : Co
+ la (CamelPhat & Elderbrook). Fiche technique Drive : https://docs.google.
+ com/spreadsheets/d/1nF1-QpmvSNINVRxXzDY_4f7J72uFnpbM/edit Planning prévi
+ sionnel\, date modifiable.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202-V12-222@cm-bar
+DTSTAMP:20261128T182000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:PHOTO DUO | Piña Colada Coco Water
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément & 
+ Maxime. Photo associée à la vidéo du 20 décembre. Ancien événement 
+ du 2 décembre replanifié au 23 décembre. Fiche technique Drive : https
+ ://docs.google.com/spreadsheets/d/1nF1-QpmvSNINVRxXzDY_4f7J72uFnpbM/edit 
+ Planning prévisionnel\, date modifiable.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cmbar-20261224-video-jackiewelles@cm-bar
+DTSTAMP:20261128T182000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:VIDÉO SOLO | Le Jackie Welles | Clément
+DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément. 
+ Cocktail à base de vodka Veenus\, citron vert\, mélasse de grenade et g
+ inger ale Fever-Tree. Musique : The Rebel Path (extrait 00:45 dans le Dri
+ ve). Fiche technique Drive : https://docs.google.com/spreadsheets/d/1kHgf
+ 6LiIy3f79PmZ8zv2HWlqhdS-XFYH/edit Planning prévisionnel\, date modifiabl
+ e.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cmbar-20261231-photo-jackiewelles@cm-bar
+DTSTAMP:20261128T182000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PHOTO SOLO | Le Jackie Welles | Clément
+DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément. P
+ hoto associée à la vidéo du 24 décembre. Fiche technique Drive : http
+ s://docs.google.com/spreadsheets/d/1kHgf6LiIy3f79PmZ8zv2HWlqhdS-XFYH/edit
+  Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
