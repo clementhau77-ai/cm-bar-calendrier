@@ -11,10 +11,13 @@ UID:20261202-V12-222@cm-bar
 DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:Photo duo — Piña Colada Original (à définir)
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
- & Maxime\nVidéo associée : V12\nRépartition : Duo\nNotes : Photo ass
- ociée à la vidéo
+SUMMARY:PHOTO DUO | Original Piña Colada
+DESCRIPTION:Publication photo en duo. Cocktail : Original Piña Colada (C
+ oco Water). Barmans : Clément et Maxime. Vidéo associée : V12. Fiche 
+ technique : https://docs.google.com/spreadsheets/d/1nF1-QpmvSNINVRxXzDY_
+ 4f7J72uFnpbM/edit . Musique associée : Cola (CamelPhat & Elderbrook). C
+ omposition de la FT : Havana Club 3 Ans 60 ml\, eau de coco fraîche 120
+  ml\, 4 morceaux d'ananas et 2 barspoons de sucre blanc. DA à définir.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -23,10 +26,14 @@ UID:20261203-V10-230@cm-bar
 DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Photo solo — Le Girly's
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément\
- nVidéo associée : V10\nRépartition : Solo 1\nNotes : Photo associée
-  à la vidéo
+SUMMARY:PHOTO SOLO | Le Girly's | Clément
+DESCRIPTION:Publication photo solo. Cocktail : Le Girly's. Barman : Clém
+ ent. Vidéo associée : V10. Fiche technique : https://docs.google.com/s
+ preadsheets/d/1PN_YyFtDjcKfezuuTVTvj40CsFTVq4_q/edit . Musique associée
+  : Into You (début à 00:50\, selon fichier Drive). Composition de la F
+ T : tequila strawberry Kick the Rules 40 ml\, jus Paloma Caraïbos 40 ml
+ \, purée de framboise Ponthier 20 ml\, citron vert 10 ml. DA à défini
+ r.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -36,9 +43,9 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Photo solo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nV
- idéo associée : V11\nRépartition : Solo 2\nNotes : Photo associée 
- à la vidéo
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nVi
+ déo associée : V11\nRépartition : Solo 2\nNotes : Photo associée à 
+ la vidéo
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -48,8 +55,8 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Story teaser — Marque apparente si possible
-DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\
- nNotes : Teaser dimanche
+DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\n
+ Notes : Teaser dimanche
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -59,9 +66,9 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Vidéo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
- & Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Nom modif
- iable
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
+  Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Nom modifia
+ ble
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -71,9 +78,9 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Photo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
- & Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Photo ass
- ociée à la vidéo
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
+  Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Photo assoc
+ iée à la vidéo
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -82,9 +89,14 @@ UID:20261210-V14-270@cm-bar
 DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Vidéo solo — Russian Cookies
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément\
- nVidéo associée : V14\nRépartition : Solo 1\nNotes : Nom modifiable
+SUMMARY:VIDÉO SOLO | Russian Cookies | Clément
+DESCRIPTION:Publication vidéo solo. Cocktail : Russian Cookies. Barman :
+  Clément. Vidéo associée : V14. Fiche technique : https://docs.google
+ .com/spreadsheets/d/1YCRH4TdbybzHrHIi3PcAKCytGFBLEQX5/edit . Musique ass
+ ociée : Танцы (extrait 00:11 à 00:35\, selon fichier Drive). Comp
+ osition de la FT : vodka Absolut fat-wash cookie 40 ml\, liqueur de caf
+ é Fair 20 ml\, expresso Nespresso 10 ml\, crème fraîche 30 % MG 30 ml
+ . DA à définir.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -94,8 +106,8 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Vidéo solo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nV
- idéo associée : V15\nRépartition : Solo 2\nNotes : Nom modifiable
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nVi
+ déo associée : V15\nRépartition : Solo 2\nNotes : Nom modifiable
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -105,8 +117,8 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Story teaser — Marque apparente si possible
-DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\
- nNotes : Teaser dimanche
+DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\n
+ Notes : Teaser dimanche
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -116,9 +128,9 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Vidéo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
- & Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Nom modif
- iable
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
+  Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Nom modifia
+ ble
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -128,9 +140,9 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Photo duo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
- & Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Photo ass
- ociée à la vidéo
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément &
+  Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Photo assoc
+ iée à la vidéo
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -139,10 +151,11 @@ UID:20261217-V14-310@cm-bar
 DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Photo solo — Russian Cookies
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément\
- nVidéo associée : V14\nRépartition : Solo 1\nNotes : Photo associée
-  à la vidéo
+SUMMARY:PHOTO SOLO | Russian Cookies | Clément
+DESCRIPTION:Publication photo solo associée à la vidéo V14 du 10 déce
+ mbre. Barman : Clément. Fiche technique : https://docs.google.com/sprea
+ dsheets/d/1YCRH4TdbybzHrHIi3PcAKCytGFBLEQX5/edit . Cocktail : Russian Co
+ okies. DA à définir.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -152,9 +165,9 @@ DTSTAMP:20261128T170000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Photo solo — Cocktail à définir
-DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nV
- idéo associée : V15\nRépartition : Solo 2\nNotes : Photo associée 
- à la vidéo
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nVi
+ déo associée : V15\nRépartition : Solo 2\nNotes : Photo associée à 
+ la vidéo
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
