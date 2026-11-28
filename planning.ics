@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//C&M BAR//Calendrier editorial//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:C&M BAR | Planning éditorial
+X-WR-CALDESC:Publications et tournages C&M BAR - Décembre 2026 et suite
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:20261202-V12-222@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Photo duo — Piña Colada Original (à définir)
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
+ & Maxime\nVidéo associée : V12\nRépartition : Duo\nNotes : Photo ass
+ ociée à la vidéo
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-V10-230@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Photo solo — Le Girly's
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément\
+ nVidéo associée : V10\nRépartition : Solo 1\nNotes : Photo associée
+  à la vidéo
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-V11-238@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Photo solo — Cocktail à définir
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nV
+ idéo associée : V11\nRépartition : Solo 2\nNotes : Photo associée 
+ à la vidéo
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-storyteaser-246@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Story teaser — Marque apparente si possible
+DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\
+ nNotes : Teaser dimanche
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206-V13-254@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Vidéo duo — Cocktail à définir
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
+ & Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Nom modif
+ iable
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-V13-262@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Photo duo — Cocktail à définir
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
+ & Maxime\nVidéo associée : V13\nRépartition : Duo\nNotes : Photo ass
+ ociée à la vidéo
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-V14-270@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Vidéo solo — Russian Cookies
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément\
+ nVidéo associée : V14\nRépartition : Solo 1\nNotes : Nom modifiable
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-V15-278@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Vidéo solo — Cocktail à définir
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nV
+ idéo associée : V15\nRépartition : Solo 2\nNotes : Nom modifiable
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-storyteaser-286@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Story teaser — Marque apparente si possible
+DESCRIPTION:Direction artistique : À définir\nBarman(s) : À définir\
+ nNotes : Teaser dimanche
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-V16-294@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Vidéo duo — Cocktail à définir
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
+ & Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Nom modif
+ iable
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-V16-302@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Photo duo — Cocktail à définir
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément 
+ & Maxime\nVidéo associée : V16\nRépartition : Duo\nNotes : Photo ass
+ ociée à la vidéo
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-V14-310@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Photo solo — Russian Cookies
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Clément\
+ nVidéo associée : V14\nRépartition : Solo 1\nNotes : Photo associée
+  à la vidéo
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-V15-318@cm-bar
+DTSTAMP:20261128T170000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Photo solo — Cocktail à définir
+DESCRIPTION:Direction artistique : DA à définir\nBarman(s) : Maxime\nV
+ idéo associée : V15\nRépartition : Solo 2\nNotes : Photo associée 
+ à la vidéo
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
