@@ -108,21 +108,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212-storyteaser-286@cm-bar
-DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261204T113200Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:STORY | Teaser Piña Colada classique
 DESCRIPTION:Statut : À publier. Format : Story. Responsable : Équipe C&M
-  BAR. Teaser en vue de la vidéo duo du 13 décembre. Planning prévision
+  BAR. Teaser en vue de la vidéo duo du 6 décembre. Planning prévision
  nel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213-V16-294@cm-bar
-DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261204T113200Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 SUMMARY:VIDÉO DUO | Piña Colada classique
 DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément &
   Maxime. Version classique\, base Havana Club 3 ans\, crème de coco Pont
@@ -135,12 +135,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216-V16-302@cm-bar
-DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTAMP:20261204T113200Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
 SUMMARY:PHOTO DUO | Piña Colada classique
 DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément & 
- Maxime. Photo liée à la vidéo duo du 13 décembre. Fiche technique Dri
+ Maxime. Photo liée à la vidéo duo du 6 décembre. Fiche technique Dri
  ve : https://docs.google.com/spreadsheets/d/1wcSzrtcJUs08gS_KumrI9llrUimF
  aN3s/edit Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
@@ -174,21 +174,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cmbar-20261219-teaser-cocowater@cm-bar
-DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261204T113200Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:STORY | Teaser Piña Colada Coco Water
 DESCRIPTION:Statut : À publier. Format : Story. Responsable : Équipe C&M
-  BAR. Teaser de la revisite à l'eau de coco publiée le 20 décembre. Pl
+  BAR. Teaser de la revisite à l'eau de coco publiée le 13 décembre. Pl
  anning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cmbar-20261220-video-cocowater@cm-bar
-DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261204T113200Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 SUMMARY:VIDÉO DUO | Piña Colada Coco Water
 DESCRIPTION:Statut : À publier. Format : Vidéo. Responsable : Clément &
   Maxime. Revisite Original Piña Colada : rhum Havana Club 3 ans\, eau de
@@ -201,13 +201,13 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261202-V12-222@cm-bar
-DTSTAMP:20261128T182000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTAMP:20261204T113200Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
 SUMMARY:PHOTO DUO | Piña Colada Coco Water
 DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément & 
- Maxime. Photo associée à la vidéo du 20 décembre. Ancien événement 
- du 2 décembre replanifié au 23 décembre. Fiche technique Drive : https
+ Maxime. Photo associée à la vidéo du 13 décembre. Ancien événement 
+ du 2 décembre replanifié au 16 décembre. Fiche technique Drive : https
  ://docs.google.com/spreadsheets/d/1nF1-QpmvSNINVRxXzDY_4f7J72uFnpbM/edit 
  Planning prévisionnel\, date modifiable.
 TRANSP:TRANSPARENT
