@@ -241,4 +241,14 @@ DESCRIPTION:Statut : À publier. Format : Photo. Responsable : Clément. P
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:cmbar-20261218-tournage@cm-bar
+DTSTAMP:20261209T191300Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:TOURNAGE | C&M BAR
+DESCRIPTION:Journée de tournage C&M BAR. Heure\, lieu et cocktails à définir. Coïncide avec la photo Maxime Margarita prévue le même jour.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
